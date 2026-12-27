@@ -1,6 +1,6 @@
 <a href="https://pfduckilot.vercel.app"><img src="assets/hero.svg" width="100%" alt="Hi there, I'm Duckilot. A felt duck in a pilot's cap flies past the words."></a>
 
-I'm Tran Hai Duc, an AI and full-stack engineer in Ho Chi Minh City. I build AI products end to end: retrieval, RAG and model serving, plus the web and desktop apps people use them in. I work part-time at [OptimAI Network](https://optimai.network) and study Computer Vision at HCMUS.
+I'm Tran Hai Duc, an AI and full-stack engineer in Ho Chi Minh City. I build AI products end to end: retrieval, RAG and model serving, plus the web and desktop apps people use them in. I study Computer Vision at HCMUS.
 
 <p>
 <a href="https://pfduckilot.vercel.app"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
