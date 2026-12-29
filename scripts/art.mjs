@@ -110,7 +110,7 @@ const card = (name, title, metric, line, art, css = "", defs = "") =>
     `<path d="M48 256H820" stroke="${C.ink}" stroke-width="2"/>` +
     f("Passenger", "Tran Hai Duc", 48, 292, 29) + f("Class", "AI engineer", 326, 292, 29) + f("Status", "Open to work", 580, 292, 29) +
     `<path d="M${stubX} 84V384" stroke="${C.ink}" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round"/><circle cx="${stubX}" cy="66" r="18" fill="${C.ink}"/><circle cx="${stubX}" cy="400" r="22" fill="${C.ink}"/>` +
-    f("Gate", "Portfolio", 920, 118, 44) + text("pfduckilot.vercel.app", 920, 206, 22, { face: "bold", fill: C.ink }) + `<g transform="translate(920 262) scale(1.14 1.2)" fill="${C.ink}">${bars}</g>`));
+    f("Gate", "Portfolio", 920, 118, 44) + text("duckilot-is-me.vercel.app", 920, 204, 18, { face: "bold", fill: C.ink }) + `<g transform="translate(920 262) scale(1.14 1.2)" fill="${C.ink}">${bars}</g>`));
 }
 
 /* ---------- buttons ---------- */
